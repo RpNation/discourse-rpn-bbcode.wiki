@@ -31,4 +31,5 @@ text
   });
 ```
 It defines the name of the tag, in this case `[print]`, and picks up it's components, the `tagInfo` and the `content`.  
-`tagInfo` is the arguments given inside the tag, in this case 
+`tagInfo` is the arguments given inside the tag, creating a dictionary. In this case `[print=line] -> {_default: "line"}`.  
+Tags with multiple arguments will return something like `[font name=fontname color=red] -> {name: "fontname", color: "red"}`
