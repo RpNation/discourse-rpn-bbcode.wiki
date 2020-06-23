@@ -1,2 +1,0 @@
-# Documentation and Understanding of the markdown-it Extension
-Here is the documentation relevant to this plugin's code, and the collective knowledge gained through working on this plugin. Blood (hopefully not), sweat (probably), and tears (definitely) was put into this plugin, and in the likely event that we must revisit this project, this wiki shall serve as a guide to the knowledge of what may be forgotten. May those who read this know, this was made in **June 2020**, so that thou shall not waste time in working with outdated code.
