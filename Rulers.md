@@ -36,9 +36,9 @@ It defines the name of the tag, in this case `[print]`, and picks up it's compon
 `tagInfo` is the arguments given inside the tag, creating a dictionary. In this case `[print=line] -> {_default: "line"}`.  
 It passes this, along with `content`, into a function that determines the html output by pushing attributes into the token.
 
-This is a brief example. The following sections will go into further detail.
+This is a brief example. The following sections will go into further detail. But first, let us start with the tag itself
 
-## Dissection of a tag
+## Dissection of a Tag
 As briefly touched upon above, a tag is composed of three parts: `tag`, `tagInfo`, `content`. This comes together like so:
 ```
 [tag tagInfo]content[/tag]
