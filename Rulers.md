@@ -51,7 +51,7 @@ Here, the value is stored as a string in the key `_default`, accessible via `tag
 ```
 [tag arg1=value1 arg2=value2 ...]
 ```
-Any number of arguments can be provided. Similar to the the single argument, every value is optional, and if missing, returns a `NULL`. Each one creates a key/value pair in `tagInfo.attrs` under their respective names.  
+Any number of arguments can be provided. Similar to the single argument, every value is optional, and if missing, returns a `NULL`. Each one creates a key/value pair in `tagInfo.attrs` under their respective names.  
 `{arg1: "value1", arg2: "value2", ...}`  
 It is up to the ruler's code to determine how to process a tag when given its arguments. The best example of this is the `[font]` tag.
 
