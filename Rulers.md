@@ -1,2 +1,1 @@
-# Rulers
-Rulers in the markdown-it extension are split into two types: Inline and Block level. 
+Rulers in the markdown-it extension are split into two general types: Inline and Block level. The order of parsing is Block Level > Inline Level. This leaves the engine with the annoying quirks of not being able to put block level tags inside inline level.
