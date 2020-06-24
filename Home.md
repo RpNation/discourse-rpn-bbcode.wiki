@@ -15,7 +15,7 @@ Websites and documentation of *some* use include:
   - [ ] Inline Level
   - [ ] Order
   - [x] tagInfo Explanation
-  - [ ] Structure
+  - [x] Structure
   - [ ] Methods
     - [ ] Wrap
       - [ ] wrap() function
