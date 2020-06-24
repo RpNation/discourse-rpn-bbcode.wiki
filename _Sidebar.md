@@ -1,4 +1,6 @@
 * [Home](https://github.com/Ghan04/discourse-rpn-bbcode/wiki)  
-* [[Rulers]]
-  * [[Example of a Ruler|Rulers#example-of-a-ruler]]
-  * [[Dissection of a Tag|Rulers#dissection-of-a-tag]]
+* __Rulers__
+  * [[Overview|Rulers:-Overview]]
+    * [[Example of a Ruler|Rulers:-Overview#example-of-a-ruler]]
+    * [[Dissection of a Tag|Rulers:-Overview#dissection-of-a-tag]]
+    * [[Structure of a Ruler|Rulers:-Overview#structure-of-a-ruler]]
