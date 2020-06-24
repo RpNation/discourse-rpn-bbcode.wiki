@@ -1,8 +1,7 @@
 Methods determine how a tag get processed into HTML. Only certain methods works with other, and some with the proper ruler type. In general, method returns either a string of a HTML element (done in CSS naming scheme; see [[wrap|Rulers:-Methods#wrap]]) or is a function that returns a `token`. Here is a list of the ones we're aware of:
-- [[wrap|Rulers:-Methods#wrap]]
-- [[replace|Rulers:-Methods#replace]]
-- [[before|Rulers:-Methods#before--after]]
-- [[after|Rulers:-Methods#before--after]]
+* [[wrap|Rulers:-Methods#wrap]]
+* [[replace|Rulers:-Methods#replace]]
+* [[before & after|Rulers:-Methods#before--after]]
 
 Here we're only discussing the different method types. For actual code on how to process a tag and generate HTML, see _____
 
