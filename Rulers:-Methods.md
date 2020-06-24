@@ -7,7 +7,31 @@ Methods determine how a tag get processed into HTML. Only certain methods works 
 See [[Structure of a Ruler|Rulers:-Overview#structure-of-a-ruler]] for how to make a Ruler
 
 ## Functions
-For the simple way of doing methods, see [[wrap|Rulers:-Methods#wrap]]. Anyway, functions are a complex way of 
+For the simple way of doing methods, see [[wrap|Rulers:-Methods#wrap]]. Anyway, function allow for `tagInfo` and `content` processing. Here is an example:
+```js
+  ruler.push("ooc", {
+    tag: "ooc",
+    replace: function (state, tagInfo, content) {
+
+      let token = state.push("div_open", "div", 1);
+      token.attrs = [["class", "bbcode-ooc"]];
+
+      state.push("div_open", "div", 1);
+
+      token = state.push("text", "", 0);
+      token.content = "OOC";
+
+      state.push("div_close", "div", -1);
+
+      token = state.push("text", "", 0);
+      token.content = content;
+
+      state.push("div_close", "div", -1);
+
+      return true;
+    }
+  });
+```
 
 ## Wrap
 `wrap` is the simplest method. Here is an example:
