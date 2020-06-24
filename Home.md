@@ -19,10 +19,10 @@ note: needs reorganization.
   - [x] Structure
   - [ ] Parsing & Processing
   - [ ] Methods
-    - [ ] Wrap
+    - [x] Wrap
       - [ ] wrap() function
-    - [ ] Replace
-    - [ ] Before & After
+    - [x] Replace
+    - [x] Before & After
   - [ ] Token
     - [ ] token.attrs
     - [ ] token.push
