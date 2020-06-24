@@ -17,8 +17,8 @@ note: needs reorganization.
   - [ ] Order
   - [x] tagInfo Explanation
   - [x] Structure
+  - [ ] Parsing & Processing
   - [ ] Methods
-    - [ ] Parsing & Processing
     - [ ] Wrap
       - [ ] wrap() function
     - [ ] Replace
