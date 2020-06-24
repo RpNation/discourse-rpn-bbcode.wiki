@@ -4,6 +4,8 @@ Methods determine how a tag get processed into HTML. Only certain methods works 
 - before
 - after
 
+Here we're only discussing the different method types. For actual code on how to process a tag and generate HTML, see _____
+
 See [[Structure of a Ruler|Rulers:-Overview#structure-of-a-ruler]] for how to make a Ruler
 
 ## Functions
@@ -47,7 +49,53 @@ A function in method requires either `state` or `startToken` and `endToken` at t
 ```
 Here `[highlight]text[/highlight]` becomes `<span class="bbcodeHighlight">text</span>`.
 
-`wrap` in this use case is extremely simple, but not very useful. Here is a use case where it take an argument.
+`wrap` in this use case is extremely simple, but not very useful. Instead, we can give it a function similar to every other method.
 ```js
 sfadsf
 ```
+
+`wrap` works with both inline and block level rulers. That being said, in our plugin, we have another function called `wrap()`, which only works with inline. See ____ for more info
+
+## Replace
+`replace` simply replaces the entire BBCode with whatever HTML is generated. Here is an example:
+```js
+  md.inline.bbcode.ruler.push("ooc", {
+    tag: "ooc",
+    replace: function (state, tagInfo, content) {
+
+      let token = state.push("div_open", "div", 1);
+      token.attrs = [["class", "bbcode-ooc"]];
+
+      state.push("div_open", "div", 1);
+
+      token = state.push("text", "", 0);
+      token.content = "OOC";
+
+      state.push("div_close", "div", -1);
+
+      token = state.push("text", "", 0);
+      token.content = content;
+
+      state.push("div_close", "div", -1);
+
+      return true;
+    }
+  });
+```
+
+## Before & After
+`before` and `after` give the greatest amount of control, as it determines what goes before and after a tag without affecting the content inside it.
+```js
+  md.block.bbcode.ruler.push("border", {
+    tag: "border",
+    before: function (state, tagInfo) {
+      let styleOption = tagInfo.attrs['_default'];
+      let token = state.push('div_open', 'div', 1);
+      token.attrs = [["class", "bbcode-border"], ["style", "border: " + styleOption]];
+    },
+    after: function (state) {
+      state.push('div_close', 'div', -1);
+    }
+  });
+```
+Unfortunately, this only works with block level rulers. However, it means that it allows blocks to be nested inside each other.
