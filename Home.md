@@ -10,6 +10,7 @@ Websites and documentation of *some* use include:
 * [Discourse's markdown-it engine repos](https://github.com/discourse/discourse/tree/79c64eaeff185b931f146dd01c3bee1ae022e6b9/app/assets/javascripts/pretty-text/addon/engines/discourse-markdown)
 
 ### To-do List
+note: needs reorganization.
 - [ ] Rulers
   - [ ] Block Level
   - [ ] Inline Level
