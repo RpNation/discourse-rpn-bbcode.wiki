@@ -51,7 +51,14 @@ Here `[highlight]text[/highlight]` becomes `<span class="bbcodeHighlight">text</
 
 `wrap` in this use case is extremely simple, but not very useful. Instead, we can give it a function similar to every other method.
 ```js
-sfadsf
+  md.block.bbcode.ruler.push("scroll", {
+    tag: "scroll",
+    wrap: function (token, tagInfo) {
+      let heightOption = tagInfo.attrs['_default'];
+      token.attrs = [["style", "max-width: 100%; padding: 5px; overflow:auto; border: 1px solid; height:" + heightOption + ";"]];
+      return true;
+    }
+  });
 ```
 
 `wrap` works with both inline and block level rulers. That being said, in our plugin, we have another function called `wrap()`, which only works with inline. See ____ for more info
