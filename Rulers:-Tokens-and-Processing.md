@@ -5,13 +5,15 @@ But first, let us start with passing tokens, as well as relevant tag components 
 ## Method Functions
 Functions can be made to process the tag, the tag arguments, and even the tag contents, providing far more flexibility than just outputting a simple HTML element + class (see [[wrap|Rulers:-Methods#wrap]]). Here are the two types of functions that can be made.
 ```js
-    method: function (token, [tagInfo, content]) {
-    ...
-    }
+method: function (token, [tagInfo, content]) {
+...
+}
+
 or
-    method: function (startToken, endToken, [tagInfo, content]) {
-    ...
-    }
+
+method: function (startToken, endToken, [tagInfo, content]) {
+...
+}
 ```
 Each function requires a single `token` or the combination `startToken` and `endToken`, with the optional arguments `tagInfo` and `content`. You'll find throughout our code that we regularly switch between using `token` and `state` for single `token`s, ignore it.
 
