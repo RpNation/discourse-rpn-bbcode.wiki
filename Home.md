@@ -8,3 +8,26 @@ Websites and documentation of *some* use include:
 * [Discourse's markdown-it extension dev guide](https://meta.discourse.org/t/developers-guide-to-markdown-extensions/66023)
 * [Discourse's BBCode Plugin](https://meta.discourse.org/t/discourse-bbcode/65425)
 * [Discourse's markdown-it engine repos](https://github.com/discourse/discourse/tree/79c64eaeff185b931f146dd01c3bee1ae022e6b9/app/assets/javascripts/pretty-text/addon/engines/discourse-markdown)
+
+### To-do List
+- [ ] Rulers
+  - [ ] Block Level
+  - [ ] Inline Level
+  - [ ] Order
+  - [x] tagInfo Explanation
+  - [ ] Structure
+  - [ ] Methods
+    - [ ] Wrap
+      - [ ] wrap() function
+    - [ ] Replace
+    - [ ] Before & After
+  - [ ] Token
+    - [ ] token.attrs
+    - [ ] token.push
+- [ ] Whitelist
+  - [ ] Simple
+  - [ ] Regex
+- [ ] Stylesheets
+- [ ] End User Javascript Functions
+  - [ ] In Ruler
+  - [ ] In Whitelist
