@@ -11,6 +11,16 @@ method: function (startToken, endToken, [tagInfo, content]) { }  //double token
 ```
 Each function requires a single `token` or the combination `startToken` and `endToken`, with the optional arguments `tagInfo` and `content`. You'll find throughout our code that we regularly switch between using `token` and `state` for single `token`'s, ignore it. We've been through a lot.
 
-From what we have found, any method can take any function. Also, all the function needs to do is just build the HTML into the token, without any need to return anything. Though we do have some functions doing a `return true` for some reason we're not quite sure why.
+From what we have found, any method can take any function. Also, all that a function needs to do is just build the HTML into the token, without any need to return anything. Though we do have some functions doing a `return true` for some reason we're not quite sure why.
 
 Although a function can be passed `tagInfo` and `content`, it is not necessary for there to be anything in them, and not having them doesn't mean a tag with them will not be processed. It is up to the code to determine how to process these optional arguments.
+
+## tagInfo
+
+## Token Components
+
+### token.push()
+
+### token.attrs
+
+### token.content
