@@ -35,3 +35,5 @@ note: needs reorganization.
 - [ ] End User Javascript Functions
   - [ ] In Ruler
   - [ ] In Whitelist
+
+Authors of this wiki: @Alteras1
