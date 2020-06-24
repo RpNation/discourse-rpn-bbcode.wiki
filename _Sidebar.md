@@ -5,3 +5,6 @@
     * [[Dissection of a Tag|Rulers:-Overview#dissection-of-a-tag]]
     * [[Structure of a Ruler|Rulers:-Overview#structure-of-a-ruler]]
   * [[Methods|Rulers:-Methods]]
+    * [[wrap|Rulers:-Methods#wrap]]
+    * [[replace|Rulers:-Methods#replace]]
+    * [[before & after|Rulers:-Methods#before--after]]
