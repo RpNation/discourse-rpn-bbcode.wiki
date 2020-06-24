@@ -90,7 +90,7 @@ Here `[highlight]text[/highlight]` becomes `<span class="bbcodeHighlight">text</
 ```
 
 ## Before & After
-`before` and `after` give the greatest amount of control, as it determines what goes before and after a tag without affecting the content inside it.
+`before` and `after` give the greatest amount of control, as it determines what goes before and after a tag without affecting the content inside it. It hasn't been tested if they can operate independently of each other yet, as we have yet to find such a use case. In any case, while `content` can be passed into them, they're best used when the intention is to not affect the content
 ```js
   md.block.bbcode.ruler.push("border", {
     tag: "border",
