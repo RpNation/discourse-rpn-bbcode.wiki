@@ -59,3 +59,22 @@ It is up to the ruler's code to determine how to process a tag when given its ar
 
 It should be noted that it is illegal to create a combined tag structure `[tag=value1 arg=value2]`, as `_default` will have the value `"value1 arg=value2"`
 
+## Structure of a Ruler
+Let us discuss the structure of a ruler. Here is the basic outline for creating a ruler:  
+```js
+function setupMarkdownIt(md) {
+
+  md.inline.bbcode.ruler.push("tagname", {
+    tag: "tagname",
+    method: "method function/value"
+  });
+
+  md.block.bbcode.ruler.push("secondtagname", {
+    tag: "secondtagname",
+    method: "method function/value"
+  });
+}
+```
+All rulers are created inside the `setupMarkdownIt(md)` function, where an array is pushed into either the block or inline level, containing the name of the tag and the method for handling it. Block and Inline levels will be discussed in a later section. For simplicity in the rest of this discussion, we'll refer to both `md.inline.bbcode.ruler` and `md.block.bbcode.ruler` as `ruler`.
+
+`ruler` is made up of the `tag` and the `method`. `tag` defines the name of the tag and seems to be case-insensitive, but as a standard, we keep it lowercase. `method` determines the html to be outputted.
