@@ -17,6 +17,7 @@ Websites and documentation of *some* use include:
   - [x] tagInfo Explanation
   - [x] Structure
   - [ ] Methods
+    - [ ] Parsing & Processing
     - [ ] Wrap
       - [ ] wrap() function
     - [ ] Replace
