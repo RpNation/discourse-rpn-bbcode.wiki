@@ -3,7 +3,7 @@ Methods determine how a tag get processed into HTML. Only certain methods works 
 * [[replace|Rulers:-Methods#replace]]
 * [[before & after|Rulers:-Methods#before--after]]
 
-Here we're only discussing the different method types. For actual code on how to process a tag and generate HTML, see [[Tokens & Processing|Rulers:-Tokens-&-Processing]]
+Here we're only discussing the different method types. For actual code on how to process a tag and generate HTML, see [[Tokens and Processing|Rulers:-Tokens-and-Processing]]
 
 See [[Structure of a Ruler|Rulers:-Overview#structure-of-a-ruler]] for how to make a Ruler
 
