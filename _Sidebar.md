@@ -4,3 +4,4 @@
     * [[Example of a Ruler|Rulers:-Overview#example-of-a-ruler]]
     * [[Dissection of a Tag|Rulers:-Overview#dissection-of-a-tag]]
     * [[Structure of a Ruler|Rulers:-Overview#structure-of-a-ruler]]
+  * [[Methods|Rulers:-Methods]]
