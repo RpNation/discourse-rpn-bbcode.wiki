@@ -7,6 +7,8 @@ Methods determine how a tag get processed into HTML. Only certain methods works 
 See [[Structure of a Ruler|Rulers:-Overview#structure-of-a-ruler]] for how to make a Ruler
 
 ## Functions
+**Remake entire section into its own page**
+
 For the simple way of doing methods, see [[wrap|Rulers:-Methods#wrap]]. Anyway, function allow for `tagInfo` and `content` processing. Here is an example:
 ```js
   md.block.bbcode.ruler.push("print", {
