@@ -2,7 +2,7 @@ Rulers are what dictate the html output of a tag. The parser will automatically 
 
 Rulers in the markdown-it extension are split into two general types: Inline and Block level. The order of parsing is Block Level > Inline Level. This leaves the engine with the annoying quirks of not being able to put block level tags inside inline level. Overall, these rulers function the same way.
 
-# Structure of a Ruler
+## Example of a Ruler
 Here is an example of a tag and its ruler, specifically a block level ruler with `replace`:
 ```
 [print=line]
