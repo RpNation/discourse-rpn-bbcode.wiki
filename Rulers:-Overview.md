@@ -43,7 +43,7 @@ As briefly touched upon above, a tag is composed of three parts: `tag`, `tagInfo
 ```
 [tag tagInfo]content[/tag]
 ```
-`tag` and `content` are self-explanatory (**Note:** `content` can be manipulated inside the ruler). `tagInfo` on the other hand is more interesting, as it is completely optional. `tagInfo` comes in two types, a single argument, and a multi-argument.
+`tag` and `content` are self-explanatory strings (**Note:** `content` can be manipulated inside the ruler). `tagInfo` on the other hand is more interesting, as it is completely optional. `tagInfo` comes in two types, a single argument, and a multi-argument.
 ### Single Argument tagInfo
 ```
 [tag=value]
