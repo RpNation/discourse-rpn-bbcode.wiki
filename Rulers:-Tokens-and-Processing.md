@@ -9,7 +9,7 @@ method: function (token, [tagInfo, content]) { } //single token
 
 method: function (startToken, endToken, [tagInfo, content]) { }  //double token
 ```
-Each function requires a single `token` or the combination `startToken` and `endToken`, with the optional arguments `tagInfo` and `content`. You'll find throughout our code that we regularly switch between using `token` and `state` for single `token`'s, ignore it. We've been through a lot.
+Each function requires a single `token` or the combination `startToken` and `endToken`, with the optional arguments `tagInfo` and `content`. You'll find throughout our code that we regularly switch between using `token` and `state` for single `token`'s, we don't know why.
 
 From what we have found, any method can take any function. Also, all that a function needs to do is just build the HTML into the token, without any need to return anything. Though we do have some functions doing a `return true` for some reason we're not quite sure why.
 
@@ -40,7 +40,36 @@ It should be noted that it is illegal to create a combined tag structure `[tag=v
 With that out of the way, let us talk about tokens. The idea of a token seems to be a long series of defined HTML elements. It's a bit weird, but just think of it as a stack, and the ruler determines what to add to the stack. The method you'll be using the most will be `token.push()`.
 
 ### token.push()
+So, `token.push` seems to be a shorthand for pushing the HTML for `token.type`, `token.tag`, and `token.nesting`, as described in the [API doc](https://markdown-it.github.io/markdown-it/#Token.prototype.nesting). The way the command is used is:
+```js
+token.push(type, tag, nesting);
+// or
+token = state.push(type, tag, nesting);
+```
+Here are some examples.
+```js
+token = state.push("div_open", "div", 1);
+// or a token can be set manually
+startToken.type = "div_open";
+startToken.tag = "div";
+startToken.nesting = 1;
+```
+#### token.type
+`token.type` is a string of the type of HTML tag (i.e. `"paragraph_open"`, `"span_close"`, `"code_inline"`). It can also take some special keywords, which will explained later. It should be noted, if the type doesn't exist, expect the BBCode to only be rendered as `<>`. We think this is because the engine begins to render a HTML element before attempting to check if its even valid.
+#### token.tag
+`token.tag` is a string of the HTML tag itself (i.e. `"p"`, `"span"`, `"div"`). An empty string is also acceptable (as will be explained later). 
+#### token.nesting
+`token.nesting` is an integer that defines the nature of the tag. `1` for opening, `-1` for closing, and `0` for self-closing.
 
 ### token.attrs
+To apply classes, styles, hrefs, and what not that a HTML tag can have, use `token.attrs`. It takes an array of strings of any size, and will properly render the defined inline attribute.
+```js
+token.attrs = [[attribute, value], ... ];
+// such as
+token.attrs = [["class", "bbcode-background"], ["style", "background-color: " + bgOption]];
+// or
+startToken.attrs = [["class", "bbcode-column column-width-" + columnOption]];
+```
+The attribute will automatically be applied to the HTML tag that was just pushed.
 
 ### token.content
