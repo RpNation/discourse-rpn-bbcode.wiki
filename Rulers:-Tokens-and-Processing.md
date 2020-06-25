@@ -16,6 +16,25 @@ From what we have found, any method can take any function. Also, all that a func
 Although a function can be passed `tagInfo` and `content`, it is not necessary for there to be anything in them, and not having them doesn't mean a tag with them will not be processed. It is up to the code to determine how to process these optional arguments.
 
 ## tagInfo
+As briefly touched upon in ____, a tag is composed of three parts: `tag`, `tagInfo`, `content`. This comes together like so:
+```
+[tag tagInfo]content[/tag]
+```
+`tag` and `content` are self-explanatory strings (**Note:** `content` can be manipulated inside the ruler). `tagInfo` on the other hand is more interesting, as it is completely optional. `tagInfo` comes in two types, a single argument, and a multi-argument.
+### Single Argument tagInfo
+```
+[tag=value]
+```
+Here, the value is stored as a string in the key `_default`, accessible via `tagInfo.attrs`. If no value is provided, `tagInfo.attrs['_default']` returns `NULL`. This happens when the tag is `[tag]` or `[tag arg1=value1 ...]`.
+### Multi-Argument tagInfo
+```
+[tag arg1=value1 arg2=value2 ...]
+```
+Any number of arguments can be provided. Similar to the single argument, every value is optional, and if missing, returns a `NULL`. Each one creates a key/value pair in `tagInfo.attrs` under their respective names.  
+`{arg1: "value1", arg2: "value2", ...}`  
+It is up to the ruler's code to determine how to process a tag when given its arguments. The best example of this is the `[font]` tag.
+
+It should be noted that it is illegal to create a combined tag structure `[tag=value1 arg=value2]`, as `_default` will have the value `"value1 arg=value2"`
 
 ## Token Components
 
