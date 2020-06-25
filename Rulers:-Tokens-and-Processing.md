@@ -82,7 +82,6 @@ A good example of its usage is `[ooc]text[/ooc]` which outputs `<div class="bbco
   ruler.push("ooc", {
     tag: "ooc",
     replace: function (state, tagInfo, content) {
-
       let token = state.push("div_open", "div", 1);
       token.attrs = [["class", "bbcode-ooc"]];
 
@@ -102,9 +101,11 @@ A good example of its usage is `[ooc]text[/ooc]` which outputs `<div class="bbco
     }
   });
 ```
-While optional, a special token can be passed before the content, that will determine how token.content is rendered. So far, we have found only two of these tokens.
+While optional, a special token can be passed before the content, that will determine how token.content is rendered. So far, we have found only two of these tokens: `"text"` and `"inline"`.
 ```js
 token = state.push("text", "", 0)
+token = state.push("inline", "", 0)
 ```
+`"text"` forces the content to be rendered as plain text, while `"inline"` makes it so that only inline tags can be rendered. To support nesting block level tags, `before` and `after` methods should be used instead, without defining either of these tokens at the end of the `before` method.
 
 **Note:** While you can just pass the `content` of the tag into `token.content`, this should only be for tags that use the `replace` method. It can work with other methods, even `wrap`, but it is ill-advised for tags that intend to support nesting.
