@@ -9,3 +9,6 @@
     * [[replace|Rulers:-Methods#replace]]
     * [[before & after|Rulers:-Methods#before--after]]
   * [[Tokens and Processing|Rulers:-Tokens-and-Processing]]
+    * [[Method Functions|Rulers:-Tokens-and-Processing#method-functions]]
+    * [[tagInfo|Rulers:-Tokens-and-Processing#taginfo]]
+    * [[Token Components|Rulers:-Tokens-and-Processing#token-components]]
