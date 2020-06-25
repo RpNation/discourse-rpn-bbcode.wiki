@@ -39,25 +39,22 @@ It passes this, along with `content`, into a function that determines the html o
 This is a brief example. The following sections will go into further detail. But first, let us start with the tag itself
 
 ## Dissection of a Tag
-As briefly touched upon above, a tag is composed of three parts: `tag`, `tagInfo`, `content`. This comes together like so:
+A tag is composed of three parts: `tag`, `tagInfo`, `content`. This comes together like so:
 ```
 [tag tagInfo]content[/tag]
 ```
-`tag` and `content` are self-explanatory strings (**Note:** `content` can be manipulated inside the ruler). `tagInfo` on the other hand is more interesting, as it is completely optional. `tagInfo` comes in two types, a single argument, and a multi-argument.
-### Single Argument tagInfo
-```
-[tag=value]
-```
-Here, the value is stored as a string in the key `_default`, accessible via `tagInfo.attrs`. If no value is provided, `tagInfo.attrs['_default']` returns `NULL`. This happens when the tag is `[tag]` or `[tag arg1=value1 ...]`.
-### Multi-Argument tagInfo
-```
-[tag arg1=value1 arg2=value2 ...]
-```
-Any number of arguments can be provided. Similar to the single argument, every value is optional, and if missing, returns a `NULL`. Each one creates a key/value pair in `tagInfo.attrs` under their respective names.  
-`{arg1: "value1", arg2: "value2", ...}`  
-It is up to the ruler's code to determine how to process a tag when given its arguments. The best example of this is the `[font]` tag.
+`tag` and `content` are self-explanatory strings (**Note:** `content` can be manipulated inside the ruler). `tagInfo` on the other hand is more interesting, as it is completely optional. `tagInfo` comes in two types, a single argument, and a multi-argument (see [[tagInfo|Rulers:-Tokens-and-Processing#taginfo]].
 
-It should be noted that it is illegal to create a combined tag structure `[tag=value1 arg=value2]`, as `_default` will have the value `"value1 arg=value2"`
+There certain limitations to these tags that come about as a limitation of markdown-it. As stated above, rulers are divided into inline and block level. Honestly, this deserves its own page, so I'll only discuss what this means for a tag.
+
+Tags must be all in a single line, or have its opening and closing tag be the start and end of a line, respectively. This means that the tag should be designed with either of the following structures in mind.
+```
+text [inlineTag]content[/inlineTag] text
+
+[blockTag]
+content
+[/blockTag]
+```
 
 ## Structure of a Ruler
 Let us discuss the structure of a ruler. Here is the basic outline for creating a ruler:  
