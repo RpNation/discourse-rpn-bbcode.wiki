@@ -12,3 +12,6 @@
     * [[Method Functions|Rulers:-Tokens-and-Processing#method-functions]]
     * [[tagInfo|Rulers:-Tokens-and-Processing#taginfo]]
     * [[Token Components|Rulers:-Tokens-and-Processing#token-components]]
+      * [[token.push()|Rulers:-Tokens-and-Processing#tokenpush]]
+      * [[token.attrs|Rulers:-Tokens-and-Processing#tokenattrs]]
+      * [[token.content|Rulers:-Tokens-and-Processing#tokencontent]]
