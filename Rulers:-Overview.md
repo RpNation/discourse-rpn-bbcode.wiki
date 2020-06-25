@@ -43,7 +43,7 @@ A tag is composed of three parts: `tag`, `tagInfo`, `content`. This comes togeth
 ```
 [tag tagInfo]content[/tag]
 ```
-`tag` and `content` are self-explanatory strings (**Note:** `content` can be manipulated inside the ruler). `tagInfo` on the other hand is more interesting, as it is completely optional. `tagInfo` comes in two types, a single argument, and a multi-argument (see [[tagInfo|Rulers:-Tokens-and-Processing#taginfo]].
+`tag` and `content` are self-explanatory strings (**Note:** `content` can be manipulated inside the ruler). `tagInfo` on the other hand is more interesting, as it is completely optional. `tagInfo` comes in two types, a single argument, and a multi-argument (see [[tagInfo|Rulers:-Tokens-and-Processing#taginfo]]).
 
 There certain limitations to these tags that come about as a limitation of markdown-it. As stated above, rulers are divided into inline and block level. Honestly, this deserves its own page, so I'll only discuss what this means for a tag.
 
