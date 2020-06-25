@@ -73,3 +73,38 @@ startToken.attrs = [["class", "bbcode-column column-width-" + columnOption]];
 The attribute will automatically be applied to the HTML tag that was just pushed.
 
 ### token.content
+To set the content inside a token, set `token.content` to a string.
+```js
+token.content = "content of the token"
+```
+A good example of its usage is `[ooc]text[/ooc]` which outputs `<div class="bbcode-ooc"><div>OOC</div>text</div>`
+```js
+  ruler.push("ooc", {
+    tag: "ooc",
+    replace: function (state, tagInfo, content) {
+
+      let token = state.push("div_open", "div", 1);
+      token.attrs = [["class", "bbcode-ooc"]];
+
+      state.push("div_open", "div", 1);
+
+      token = state.push("text", "", 0);
+      token.content = "OOC";
+
+      state.push("div_close", "div", -1);
+
+      token = state.push("text", "", 0);
+      token.content = content;
+
+      state.push("div_close", "div", -1);
+
+      return true;
+    }
+  });
+```
+While optional, a special token can be passed before the content, that will determine how token.content is rendered. So far, we have found only two of these tokens.
+```js
+token = state.push("text", "", 0)
+```
+
+**Note:** While you can just pass the `content` of the tag into `token.content`, this should only be for tags that use the `replace` method. It can work with other methods, even `wrap`, but it is ill-advised for tags that intend to support nesting.
