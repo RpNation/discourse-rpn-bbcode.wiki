@@ -16,7 +16,7 @@ From what we have found, any method can take any function. Also, all that a func
 Although a function can be passed `tagInfo` and `content`, it is not necessary for there to be anything in them, and not having them doesn't mean a tag with them will not be processed. It is up to the code to determine how to process these optional arguments.
 
 ## tagInfo
-As briefly touched upon in ____, a tag is composed of three parts: `tag`, `tagInfo`, `content`. This comes together like so:
+As briefly touched upon in [[Dissection of a Tag|Rulers:-Overview#dissection-of-a-tag]], a tag is composed of three parts: `tag`, `tagInfo`, `content`. This comes together like so:
 ```
 [tag tagInfo]content[/tag]
 ```
@@ -37,6 +37,7 @@ It is up to the ruler's code to determine how to process a tag when given its ar
 It should be noted that it is illegal to create a combined tag structure `[tag=value1 arg=value2]`, as `_default` will have the value `"value1 arg=value2"`
 
 ## Token Components
+With that out of the way, let us talk about tokens. The idea of a token seems to be a long series of defined HTML elements. It's a bit weird, but just think of it as a stack, and the ruler determines what to add to the stack. The method you'll be using the most will be `token.push()`.
 
 ### token.push()
 
