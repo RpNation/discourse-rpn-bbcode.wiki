@@ -19,15 +19,16 @@ note: needs reorganization.
   - [ ] Order
   - [x] tagInfo Explanation
   - [x] Structure
-  - [ ] Parsing & Processing
-  - [ ] Methods
+  - [x] Methods
     - [x] Wrap
-      - [ ] wrap() function
     - [x] Replace
     - [x] Before & After
+  - [ ] Parsing & Processing
   - [ ] Token
-    - [ ] token.attrs
-    - [ ] token.push
+    - [x] token.attrs
+    - [x] token.push
+    - [ ] token.content
+    - [ ] wrap() function
 - [ ] Whitelist
   - [ ] Simple
   - [ ] Regex
