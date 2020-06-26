@@ -57,7 +57,7 @@ startToken.nesting = 1;
 #### token.type
 `token.type` is a string of the type of HTML tag (i.e. `"paragraph_open"`, `"span_close"`, `"code_inline"`). It can also take some special keywords, which will explained later. It should be noted, if the type doesn't exist, expect the BBCode to only be rendered as `<>`. We think this is because the engine begins to render a HTML element before attempting to check if its even valid.
 #### token.tag
-`token.tag` is a string of the HTML tag itself (i.e. `"p"`, `"span"`, `"div"`). An empty string is also acceptable (as will be explained later). 
+`token.tag` is a string of the HTML tag itself (i.e. `"p"`, `"span"`, `"div"`). An empty string is also acceptable (as shown later). 
 #### token.nesting
 `token.nesting` is an integer that defines the nature of the tag. `1` for opening, `-1` for closing, and `0` for self-closing.
 
