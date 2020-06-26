@@ -40,7 +40,7 @@ It should be noted that it is illegal to create a combined tag structure `[tag=v
 With that out of the way, let us talk about tokens. The idea of a token seems to be a long series of defined HTML elements. It's a bit weird, but just think of it as a stack, and the ruler determines what to add to the stack. The method you'll be using the most will be `token.push()`.
 
 ### token.push()
-So, `token.push` seems to be a shorthand for pushing the HTML for `token.type`, `token.tag`, and `token.nesting`, as described in the [API doc](https://markdown-it.github.io/markdown-it/#Token.prototype.nesting). The way the command is used is:
+So, `token.push()` seems to be a shorthand for pushing the HTML for `token.type`, `token.tag`, and `token.nesting` all at the same time, as described in the [API doc](https://markdown-it.github.io/markdown-it/#Token.prototype.nesting). The way the command is used is:
 ```js
 token.push(type, tag, nesting);
 // or
