@@ -15,3 +15,5 @@
       * [[token.push()|Rulers:-Tokens-and-Processing#tokenpush]]
       * [[token.attrs|Rulers:-Tokens-and-Processing#tokenattrs]]
       * [[token.content|Rulers:-Tokens-and-Processing#tokencontent]]
+  * [[Block and Inline|Rulers:-Block-and-Inline]]
+    * [[Block|Rulers:-Block-and-Inline#block]]
