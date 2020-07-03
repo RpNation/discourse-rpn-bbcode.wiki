@@ -27,7 +27,7 @@ note: needs reorganization.
   - [ ] Token
     - [x] token.attrs
     - [x] token.push
-    - [ ] token.content
+    - [x] token.content
     - [ ] wrap() function
 - [ ] Whitelist
   - [ ] Simple
