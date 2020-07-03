@@ -23,12 +23,11 @@ note: needs reorganization.
     - [x] Wrap
     - [x] Replace
     - [x] Before & After
-  - [ ] Parsing & Processing
-  - [ ] Token
+  - [x] Parsing & Processing
+  - [x] Token
     - [x] token.attrs
     - [x] token.push
     - [x] token.content
-    - [ ] wrap() function
 - [ ] Whitelist
   - [ ] Simple
   - [ ] Regex
