@@ -17,3 +17,5 @@
       * [[token.content|Rulers:-Tokens-and-Processing#tokencontent]]
   * [[Block and Inline|Rulers:-Block-and-Inline]]
     * [[Block|Rulers:-Block-and-Inline#block]]
+    * [[Inline|Rulers:-Block-and-Inline#inline]]
+    * [[Order|Rulers:-Block-and-Inline#order]]
