@@ -13,3 +13,6 @@ It must be said that using `before` and `after` or `wrap` will allow content ins
 md.inline.bbcode.ruler.push()
 ```
 So the Inline level is meant for bbcode tags that fit on a single line or affect text formatting, stuff like bolding, fonts, etc. The available methods are `wrap` and `replace`. It will not allow block level tags inside it, so for those wanting to do stuff like mass fonts, make a block level ruler as well.
+
+## Order
+The order of parsing is Block level, then Inline level.
