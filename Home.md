@@ -13,10 +13,10 @@ Websites and documentation of *some* use include:
 
 ### To-do List
 note: needs reorganization.
-- [ ] Rulers
-  - [ ] Block Level
-  - [ ] Inline Level
-  - [ ] Order
+- [x] Rulers
+  - [x] Block Level
+  - [x] Inline Level
+  - [x] Order
   - [x] tagInfo Explanation
   - [x] Structure
   - [x] Methods
